@@ -2,7 +2,7 @@
 
 Le sessioni di Claude Code del Mac sull’iPhone, scrivendo o a voce (gpt-live-1: tocca l’onda nel campo di testo). L’app assomiglia alla scheda Code dell’app Claude: all’avvio mostra le sessioni del Mac, come l’elenco dell’app Claude; ne apri una e vedi la cronologia, poi continui a scrivere o a parlare.
 
-Stato e prossimi passi sono in [docs/progress.md](docs/progress.md); come è fatto, in [docs/architettura.md](docs/architettura.md).
+Come è fatto: [docs/architettura.md](docs/architettura.md).
 
 ## Accendere ClaudeVoce sul Mac
 
