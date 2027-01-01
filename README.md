@@ -10,7 +10,7 @@ The app looks like the Code tab of the Claude app: it lists the Mac's sessions, 
 - **Cloudflare Worker** (`src/`, with a Durable Object called `Ponte`): the bridge between the phone and the Mac, plus the voice calls. Provider keys live only as Cloudflare secrets.
 - **Mac program** (`mac/agente.mjs`, Claude Agent SDK): connects out to the Worker (it opens no ports on the Mac) and runs the sessions with the Claude Code installed on the Mac. Work started on the phone is handed back to the Claude app on the Mac automatically.
 
-Architecture details (in Italian): [docs/architettura.md](docs/architettura.md). Setup and usage (in Italian): [LEGGIMI.md](LEGGIMI.md).
+Architecture: [docs/architecture.md](docs/architecture.md). Setup and usage: [GUIDE.md](GUIDE.md).
 
 ## Status
 
