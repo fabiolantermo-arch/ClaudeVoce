@@ -1,0 +1,11 @@
+node_modules/
+.wrangler/
+worker-configuration.d.ts
+private/
+work/
+*.log
+.DS_Store
+.dev.vars
+.claude/settings.local.json
+xcuserdata/
+DerivedData/

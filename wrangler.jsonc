@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "claudevoce",
+  "account_id": "f6d9c6ef1a0b2e501458f29c127ff4c7",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-06",
+  "observability": {"enabled":true,"logs":{"enabled":true,"head_sampling_rate":1}},
+  // Segreti (wrangler secret put, solo con il «Sì, pubblica»): MAC_TOKEN e APP_TOKEN, presi da private/mac-token e private/app-token.
+  "durable_objects": {"bindings":[{"name":"PONTE","class_name":"Ponte"}]},
+  "migrations": [{"tag":"v1-ponte","new_sqlite_classes":["Ponte"]}]
+}
