@@ -1,7 +1,7 @@
 import Foundation
 
 // Il cuore dell'app, senza interfaccia e senza rete (si prova sul Mac con ios/prove.mjs): cosa arriva dal Worker,
-// cosa si manda, e come cambiano elenco delle sessioni e chat. Solo i campi noti del protocollo (docs/architettura.md).
+// cosa si manda, e come cambiano elenco delle sessioni e chat. Solo i campi noti del protocollo (docs/architecture.md).
 
 enum Ingresso: Equatable {
     case collegato(mac: StatoMac)
