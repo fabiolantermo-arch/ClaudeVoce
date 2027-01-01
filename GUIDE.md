@@ -2,6 +2,8 @@
 
 Your Mac's Claude Code sessions on the iPhone, by text or by voice (tap the wave in the text field). The app looks like the Code tab of the Claude app: at launch it shows the Mac's sessions, like the Claude app's list; you open one and see its history, then keep typing or talking.
 
+**Voice works inside any session**, unlike the official Claude app, where voice chat stays outside Claude Code sessions: open a session, tap the wave and speak, and what you say goes to Claude Code in that session.
+
 How it is built: [docs/architecture.md](docs/architecture.md).
 
 ## Starting ClaudeVoce on the Mac
